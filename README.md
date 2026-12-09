@@ -35,7 +35,7 @@
   +++++    /++++/:-:/++++/     +++++       ARCHITECTURE: Modern Web, Clean UI/UX, HealthTech Systems
   +++++-    :+++++++++++:     -+++++       MODULES    : [TS, React, Next.js, Node.js, SQL, Docker]
   `++++++:`   `.-///-.`     `:++++++`      PROTOCOLS  : HTTPS // WSS // SSH // REST // GraphQL
-   `/+++++++/:-.       .-:/+++++++/`       STATUS     : [ONLINE] Exploring, hacking & shipping code
+   `/+++++++/:-.       .-:/+++++++/`       STATUS     : [ONLINE]
      ./+++++++++++++++++++++++++/.
         `:///////////////////:`
 ```
